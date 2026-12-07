@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="88" fill="#050505"/>
+<rect x="7" y="7" width="498" height="498" rx="82" fill="none" stroke="#b7e900" stroke-width="8"/>
+<g fill="#fff" stroke="#252525" stroke-width="5" stroke-linejoin="round">
+<path d="M118 157c-30-2-45-24-36-48 6-16 20-25 39-25 3-27 24-44 49-39 14-30 52-32 68-7 21-4 40 14 39 36-1 16-10 27-23 34 15 8 20 24 12 38-7 12-20 17-38 17H118z"/>
+</g>
+<text x="256" y="290" text-anchor="middle" fill="#fff" font-family="Brush Script MT,Segoe Script,cursive" font-size="145" font-style="italic" font-weight="700">Gusto</text>
+<text x="256" y="378" text-anchor="middle" fill="#b7e900" font-family="Arial,sans-serif" font-size="76" font-style="italic" font-weight="900" letter-spacing="3">MENU</text>
+<path d="M110 398 Q255 425 402 397" fill="none" stroke="#b7e900" stroke-width="8" stroke-linecap="round"/>
+<g stroke="#fff" stroke-width="11" stroke-linecap="round" fill="none">
+<path d="M208 451l96-68M208 383l96 68"/>
+<path d="M197 370l-14-18m27 6-13-20m28 10-12-20"/>
+</g>
+</svg>
