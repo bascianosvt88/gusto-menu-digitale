@@ -1,0 +1,18 @@
+{
+  "name": "Gusto Menù Digitale",
+  "short_name": "Gusto Menù",
+  "description": "Il menù digitale di Gusto – il piacere in tavola",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "icons": [
+    {
+      "src": "./icon-gusto-menu.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
